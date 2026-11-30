@@ -159,7 +159,7 @@ export default function RootLayout({
                   ],
                   "sameAs": [
                     "https://www.linkedin.com/in/romain-rubens-ba660323b/",
-                    "https://www.behance.net/rubensromain",
+                    "https://behance.net/romainrubens",
                     "https://medium.com/@romainrubens",
                     "https://www.pinterest.com/rubensromain/_created",
                   ],

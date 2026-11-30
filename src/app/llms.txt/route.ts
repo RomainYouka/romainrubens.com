@@ -42,7 +42,7 @@ export function GET() {
     "- [Email](mailto:hello@romainrubens.com)",
     "- [Rendez-vous](https://cal.com/romainrubens)",
     "- [LinkedIn](https://www.linkedin.com/in/romain-rubens-ba660323b/)",
-    "- [Behance](https://www.behance.net/rubensromain)",
+    "- [Behance](https://behance.net/romainrubens)",
     "- [Medium](https://medium.com/@romainrubens)",
     "- [Pinterest](https://www.pinterest.com/rubensromain/_created)",
     "## Articles",
